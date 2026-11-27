@@ -1,6 +1,6 @@
 # Asphocart
 
-A small online shop: clothes, books, perfume, attar and gadgets. One static page (`index.html`), no build step.
+An e-commerce online shop: clothes, books, perfume, attar, art & craft and gadgets. One static page (`index.html`), no build step.
 
 ## How it works
 - Products live inside `index.html`: the `P` list (all products) and the `PF` list (perfumes with sizes and photos).
